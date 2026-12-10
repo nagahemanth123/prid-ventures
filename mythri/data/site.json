@@ -1,0 +1,61 @@
+{
+ "id": "mythri",
+ "name": "Mythri Enclave",
+ "short": "Mythri",
+ "wa": "916363626204",
+ "contacts": [
+  [
+   "Vinod Reddy",
+   "63 63 62 62 04"
+  ],
+  [
+   "Vishal Reddy",
+   "90 93 39 39 39"
+  ]
+ ],
+ "amenities": [
+  [
+   "road",
+   "CC roads",
+   "30 ft wide roads inside the layout"
+  ],
+  [
+   "drain",
+   "Underground drainage",
+   ""
+  ],
+  [
+   "bolt",
+   "Electricity",
+   ""
+  ],
+  [
+   "drop",
+   "Water supply",
+   ""
+  ],
+  [
+   "arch",
+   "Grand entrance arch",
+   "At the gate"
+  ],
+  [
+   "wall",
+   "Compound wall",
+   "Around the layout"
+  ],
+  [
+   "solar",
+   "Solar fencing",
+   ""
+  ],
+  [
+   "tree",
+   "Avenue plantation",
+   "Trees along the roads"
+  ]
+ ],
+ "nearby": null,
+ "api": "https://prid-plots.pages.dev/api/mythri",
+ "hub": "https://work.busyfox.in/prid-ventures/"
+}
