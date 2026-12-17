@@ -4,11 +4,11 @@
   'use strict';
   const API = 'https://prid-plots.pages.dev/api/';
   const VENTURES = [
-    { id: 'mythri', name: 'Mythri Enclave', layout: '/prid-ventures/mythri/data/layout.json', map: '/mythri-3d/', tag: '3D view',
+    { id: 'mythri', name: 'Mythri Enclave', layout: '/prid-ventures/mythri/data/layout.json', map: 'https://twothree.agency/mythri-3d/', tag: '3D view',
       staffMap: '/prid-ventures/mythri/admin/', buyers: '/prid-ventures/mythri/admin/staff.html' },
-    { id: 'ekam', name: 'Ekam Residences', layout: '/ekam-residences/data/layout.json', map: '/ekam-residences/',
+    { id: 'ekam', name: 'Ekam Residences', layout: '/ekam-residences/data/layout.json', map: 'https://twothree.agency/ekam-residences/',
       staffMap: '/ekam-residences/admin/', buyers: '/ekam-residences/admin/staff.html' },
-    { id: 'pranava', name: 'Pranava Enclave', layout: '/pranava-enclave/data/layout.json', map: '/pranava-enclave/',
+    { id: 'pranava', name: 'Pranava Enclave', layout: '/pranava-enclave/data/layout.json', map: 'https://twothree.agency/pranava-enclave/',
       staffMap: '/pranava-enclave/admin/', buyers: '/pranava-enclave/admin/staff.html' },
   ];
   const waLink = () => 'https://wa.me/916363626204?text=' + encodeURIComponent(t('wa.msg'));
